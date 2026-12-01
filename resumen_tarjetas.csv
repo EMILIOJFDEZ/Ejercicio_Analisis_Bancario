@@ -1,0 +1,7 @@
+﻿categoria_utilizacion,clientes,tasa_clientes_con_impagos,impagos_medios,score_medio,descubiertos_medios
+25-50%,994,0.105,0.176,594.925,2.316
+50-75%,283,0.177,0.311,534.637,2.894
+75-100%,36,0.417,0.611,446.633,4.5
+<25%,1169,0.068,0.109,629.524,1.597
+>100%,5,0.4,0.6,531.02,4.2
+Sin dato / sin límite,16,0.062,0.062,613.875,1.75
